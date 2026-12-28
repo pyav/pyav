@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @pyav
-- 👀 I’m interested in software architecture and problem solving
-- 💞️ I’m looking to collaborate on problem solving, software design and architecture
+- 👀 I’m interested in distributed systems, microservices, software architecture and problem solving
+- 💞️ I’m looking to collaborate on software design and architecture
 - 📫 How to reach me => Email, LinkedIn, Tweet.
 
 <!---
